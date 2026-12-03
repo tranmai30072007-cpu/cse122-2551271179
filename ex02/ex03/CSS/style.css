@@ -1,0 +1,143 @@
+
+/* ==============================
+   1. CAI DAT CHUNG
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 20px;
+
+    /* Nen xanh bien chuyen sac */
+    background: linear-gradient(to bottom, #7ec8e3, #0a5c8a);
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==============================
+   2. KHUNG BAI VIET
+============================== */
+
+.container {
+    width: 90%;
+    max-width: 900px;
+
+    margin: 0 auto;
+    padding: 30px;
+
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+/* ==============================
+   3. TIEU DE
+============================== */
+
+h1 {
+    text-align: center;
+
+    color: #0b3d5c;
+    font-size: 30px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==============================
+   4. DOAN MO DAU (SAPO)
+============================== */
+
+.sapo {
+    background-color: #0b3d5c;
+    color: white;
+
+    padding: 15px;
+    border-radius: 6px;
+
+    font-style: italic;
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==============================
+   5. HINH ANH
+============================== */
+
+.halong-image {
+    float: right;
+
+    width: 34%;
+    height: auto;
+
+    margin-left: 20px;
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+}
+
+
+/* ==============================
+   6. NOI DUNG BAI VIET
+============================== */
+
+p {
+    text-align: justify;
+
+    font-family: Georgia, serif;
+    font-size: 18px;
+
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   7. CHU CAI DAU TIEN (DROP CAP)
+============================== */
+
+p::first-letter {
+    font-size: 3rem;
+    font-weight: bold;
+
+    color: #0b3d5c;
+
+    float: left;
+    margin-right: 7px;
+    line-height: 0.9;
+}
+
+
+/* ==============================
+   8. HIEN THI TREN DIEN THOAI
+============================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 100%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .halong-image {
+        float: none;
+        display: block;
+
+        width: 100%;
+        margin: 0 0 15px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
