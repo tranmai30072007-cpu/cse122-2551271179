@@ -1,0 +1,66 @@
+
+/* Cài đặt chung */
+body {
+    font-family: "Times New Roman", serif;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Khung nội dung */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Tiêu đề chính */
+h1 {
+    color: #1565C0;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 26px;
+    margin-bottom: 16px;
+}
+
+/* Tiêu đề dòng thứ hai */
+h1 span {
+    display: block;
+    font-size: 0.7em;
+}
+
+/* Ảnh banner */
+.anh-banner {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 16px 0;
+}
+
+/* Định dạng đoạn văn */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Chữ cái đầu đoạn văn */
+p::first-letter {
+    color: #C62828;
+    font-size: 3rem;
+    font-weight: bold;
+    float: left;
+    line-height: 0.85;
+    padding: 0.1rem 0.35rem 0 0;
+}
+
+/* Thanh tiêu đề phụ */
+.tieu-de-phu {
+    background-color: #1565C0;
+    color: white;
+    text-align: right;
+    padding: 6px 10px;
+    font-size: 16px;
+    margin: 16px 0;
+}
