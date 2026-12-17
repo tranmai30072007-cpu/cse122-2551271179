@@ -1,0 +1,145 @@
+/* =================================
+   1. KHAI BÁO BIẾN CSS
+================================= */
+:root {
+    --bg-color: #0f172a;
+    --card-color: #1e293b;
+    --text-color: #e2e8f0;
+    --muted-color: #94a3b8;
+
+    --card-radius: 10px;
+    --grid-gap: 18px;
+    --image-height: 170px;
+}
+/* =================================
+   2. THIẾT LẬP CHUNG
+================================= */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+/* =================================
+   3. KHUNG THƯ VIỆN ẢNH
+================================= */
+.gallery-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 14px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+/* =================================
+   4. TIÊU ĐỀ
+================================= */
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.gallery-header h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 700;
+}
+.gallery-header p {
+    margin: 0;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* =================================
+   5. LƯỚI ẢNH 3 CỘT
+================================= */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--grid-gap);
+}
+/* =================================
+   6. KHUNG TỪNG ẢNH
+================================= */
+.image-card {
+    margin: 0;
+    overflow: hidden;
+
+    background-color: var(--card-color);
+    border-radius: var(--card-radius);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+/* =================================
+   7. HÌNH ẢNH
+================================= */
+.image-card img {
+    display: block;
+    width: 100%;
+    height: var(--image-height);
+    object-fit: cover;
+}
+/* =================================
+   8. CHÚ THÍCH ẢNH
+================================= */
+.image-card figcaption {
+    padding: 8px 10px;
+
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.4;
+}
+/* =================================
+   9. HIỆU ỨNG HOVER
+================================= */
+.image-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+/* =================================
+   10. RESPONSIVE - TABLET
+================================= */
+@media (max-width: 768px) {
+    .image-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-container {
+        padding: 20px 12px;
+    }
+}
+/* =================================
+   11. RESPONSIVE - MOBILE
+================================= */
+@media (max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+    .gallery-container {
+        padding: 16px 10px;
+    }
+    .gallery-header h1 {
+        font-size: 20px;
+    }
+    .image-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .image-card img {
+        height: 170px;
+    }
+}
+/* =================================
+   12. DARK MODE
+================================= */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #020617;
+        color: var(--text-color);
+    }
+}
