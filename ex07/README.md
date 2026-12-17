@@ -51,7 +51,7 @@ ex07/
 ## 8. Thông tin sinh viên
 - Họ và tên: **Trần Thị Mai**
 - Lớp: **67ANM1**
-- Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
+- Môn học: Phát triển ứng dụng web cơ bản
 - Bài tập: Bài 07 – Trang chương trình khuyến mãi dầu gội Double Rich
 
 ## 9. Ghi chú
