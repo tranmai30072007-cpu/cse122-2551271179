@@ -50,7 +50,7 @@ ex06/
 ## 8. Thông tin sinh viên
 - Họ và tên: **Trần Thị Mai**
 - Lớp: **67ANM1**
-- Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
+- Môn học: Phát triển ứng dụng web cơ bản
 - Bài tập: Bài 06 – Bảng danh sách Các món ngon Hà Nội
 
 ## 9. Ghi chú
