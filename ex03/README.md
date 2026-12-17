@@ -49,8 +49,8 @@ ex03/
 > Tài nguyên: Ảnh minh họa được tham chiếu tại images/vinh-ha-long.jpg.
 
 ## 8. Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
+- Họ và tên: **Trần Thị Mai**
+- Lớp: **67ANM1**
 - Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
 - Bài tập: Bài 03 – Trang giới thiệu Di sản Vịnh Hạ Long
 
