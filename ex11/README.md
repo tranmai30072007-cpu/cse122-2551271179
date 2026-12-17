@@ -84,8 +84,8 @@ Trang demo là thư viện gồm 6 ảnh danh thắng Việt Nam, có tiêu đ�
 - Mã HTML và CSS được lưu ở các tệp riêng biệt.
 
 ## 9. Thông tin tác giả
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
+- Họ và tên: **Trần Thị Mai**
+- Lớp: **67ANM1**
 - Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
 - Bài tập: Bài 11 – Thư viện ảnh Việt Nam
 
