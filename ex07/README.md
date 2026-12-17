@@ -49,8 +49,8 @@ ex07/
 > Tài nguyên: Ảnh sản phẩm được tham chiếu tại images/DoubleRich.jpg.
 
 ## 8. Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
+- Họ và tên: **Trần Thị Mai**
+- Lớp: **67ANM1**
 - Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
 - Bài tập: Bài 07 – Trang chương trình khuyến mãi dầu gội Double Rich
 
