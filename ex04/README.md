@@ -51,7 +51,7 @@ ex04/
 ## 8. Thông tin sinh viên
 - Họ và tên: **Trần Thị Mai**
 - Lớp: **67ANM1**
-- Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
+- Môn học: Phát triển ứng dụng web cơ bản
 - Bài tập: Bài 04 – Trang giới thiệu thành phố Đà Nẵng
 
 ## 9. Ghi chú
