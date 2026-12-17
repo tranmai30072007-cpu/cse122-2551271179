@@ -49,8 +49,8 @@ ex08/
 > Tài nguyên: Các ảnh minh họa được tham chiếu trong thư mục images/. Kiểm tra tên file thực tế trong thư mục để bảo đảm đường dẫn khớp.
 
 ## 8. Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
+- Họ và tên: **Trần Thị Mai**
+- Lớp: **67ANM1**
 - Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
 - Bài tập: Bài 08 – Cổng thông tin chuyên mục Ai? Cái gì? Ở đâu?
 
