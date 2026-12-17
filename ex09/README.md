@@ -49,8 +49,8 @@ ex09/
 > Lưu ý: Thông tin Nguyễn Văn An trong CV là nội dung mẫu đang có trong mã nguồn. Hãy thay bằng thông tin cá nhân chính xác nếu giảng viên yêu cầu.
 
 ## 8. Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
+- Họ và tên: **Trần Thị Mai**
+- Lớp: **67ANM1**
 - Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
 - Bài tập: Bài 09 – Trang Hồ sơ cá nhân trực tuyến (CV Online)
 
