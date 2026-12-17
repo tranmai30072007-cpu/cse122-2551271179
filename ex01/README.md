@@ -42,9 +42,9 @@ ex01/
 Đối chiếu giao diện trên trình duyệt với yêu cầu đề bài và kiểm tra các thành phần nội dung, hình ảnh, màu sắc, khoảng cách và cách bố trí.
 
 ## 8. Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
-- Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
+- Họ và tên: **[Trần Thị Mai]**
+- Lớp: **[67ANM1]**
+- Môn học: Phát triển ứng dụng web cơ bản
 - Bài tập: Bài 01 – Trang thơ Bốn mùa
 
 ## 9. Ghi chú
