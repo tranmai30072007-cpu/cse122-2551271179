@@ -47,8 +47,8 @@ ex02/
 > Tài nguyên: Ảnh được tham chiếu tại images/greatwall.jpg.
 
 ## 8. Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
+- Họ và tên: **Trần Thị Mai**
+- Lớp: **67ANM1**
 - Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
 - Bài tập: Bài 02 – Poster du lịch Hành trình Trung Hoa
 
