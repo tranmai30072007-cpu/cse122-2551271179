@@ -48,8 +48,8 @@ ex10/
 > Lưu ý: Form hiện đặt action="#" và method="post"; repository chưa thể hiện máy chủ xử lý dữ liệu. Nút gửi chưa đồng nghĩa dữ liệu đã được gửi đến một hệ thống nhận liên hệ.
 
 ## 8. Thông tin sinh viên
-- Họ và tên: **[Điền họ và tên sinh viên]**
-- Lớp: **[Điền lớp]**
+- Họ và tên: **Trần Thị Mai**
+- Lớp: **67ANM1**
 - Môn học: HTML5 Cơ Bản và Thẻ Ngữ Nghĩa
 - Bài tập: Bài 10 – Biểu mẫu liên hệ
 
