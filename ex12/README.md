@@ -45,9 +45,9 @@ Không cần cài đặt thư viện hoặc máy chủ để chạy ứng dụng
 - Hình nền Nen.gif được hiển thị lặp lại.
 
 ## 7. Ảnh chụp giao diện
-Ảnh demo được lưu tại: ex12/images/demo.png
+Ảnh demo được lưu tại: images/demo.png
 
-![Giao diện ứng dụng In lịch](ex12/images/demo.png)
+![Giao diện ứng dụng In lịch](images/demo.png)
 
 ## 8. Tác giả và liên hệ
 - Họ và tên: Trần Thị Mai
