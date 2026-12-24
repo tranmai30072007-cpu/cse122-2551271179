@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  background: #eeeeee;
+  font-family: Arial, sans-serif;
+}
+
+/* Khung đồng hồ LED */
+.dong-ho {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  background: #000000;
+  border-radius: 8px;
+}
+
+/* Ảnh chữ số và dấu hai chấm */
+.dong-ho img {
+  height: 52px;
+}
+
+/* Khung lời chào */
+.chao {
+  padding: 10px 24px;
+  background: #ffffff;
+  color: #c62828;
+  font-size: 22px;
+  font-style: italic;
+}
