@@ -37,8 +37,7 @@ Xây dựng biểu mẫu đăng ký tài khoản bằng HTML, CSS và JavaScript
 Biểu mẫu có thể phát hiện các trường bỏ trống, email không hợp lệ, mật khẩu quá ngắn và mật khẩu xác nhận không trùng khớp. Khi tất cả dữ liệu hợp lệ, trang hiển thị thông báo đăng ký thành công.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế tại mục này sau khi hoàn thành.
-
+![Giao diện Form đăng ký tài khoản và kiểm tra dữ liệu](images/demo.png)
 ## 8. Tác giả và liên hệ
 
 - Họ và tên: Trần Thị Mai
