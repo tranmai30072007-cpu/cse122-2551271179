@@ -56,9 +56,8 @@ Không cần cài đặt thư viện hoặc máy chủ riêng để chạy ứng
 - Thời gian tự động cập nhật mỗi giây.
 - Lời chào phù hợp với giờ hiện tại.
 
-## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế của bài làm tại mục này sau khi hoàn thành và lưu ảnh vào thư mục `images`.
-
+## 7. Ảnh chụp giao diện.
+![Giao diện đồng hồ điện tử](images/demo.png)
 ## 8. Tác giả và liên hệ
 - Họ và tên: Trần Thị Mai
 - Mã số sinh viên: 2551271179
