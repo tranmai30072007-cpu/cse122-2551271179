@@ -35,8 +35,7 @@ Xây dựng trang web minh họa chức năng chuyển đổi giữa chế độ
 Giao diện có thể chuyển đổi qua lại giữa chế độ Sáng và Tối. Các thành phần thay đổi màu theo CSS Variables và có hiệu ứng chuyển đổi mượt.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện ở cả hai chế độ Sáng và Tối tại mục này sau khi hoàn thành.
-
+![Giao diện Chuyển đổi giao diện Sáng / Tối](images/demo.png)
 ## 8. Tác giả và liên hệ
 
 - Họ và tên: Trần Thị Mai
