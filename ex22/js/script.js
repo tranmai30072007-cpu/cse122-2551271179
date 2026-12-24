@@ -1,0 +1,12 @@
+const congGat = document.getElementById("cong-gat");
+const trangThai = document.getElementById("trang-thai");
+
+congGat.addEventListener("click", () => {
+  // Thêm class "toi" nếu chưa có, bỏ nếu đã có
+  const dangToi = document.body.classList.toggle("toi");
+
+  congGat.setAttribute("aria-pressed", dangToi);
+  trangThai.textContent = dangToi
+    ? "Đây là giao diện ở chế độ TỐI (đang bật)."
+    : "Đây là giao diện ở chế độ SÁNG.";
+});
