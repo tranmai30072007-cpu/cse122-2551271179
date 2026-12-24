@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.khung-4-vung {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  min-height: 100vh;
+}
+
+/* Vùng 1: Banner */
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  background: #C62828 url("../images/Nen_banner.jpg") center / cover;
+  color: #ffffff;
+}
+
+.banner img {
+  height: 50px;
+}
+
+.banner h1 {
+  font-size: 20px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Vùng 2: Menu dọc */
+.menu-doc {
+  grid-area: menu;
+  padding-top: 8px;
+  background: linear-gradient(to bottom, #C62828, #8E0000);
+}
+
+.menu-doc a {
+  display: block;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.menu-doc a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Vùng 3: Nội dung chính */
+main {
+  grid-area: main;
+  padding: 18px 20px;
+  background: #FFFFFF;
+}
+
+main h2 {
+  margin-bottom: 14px;
+  color: #C62828;
+  font-size: 20px;
+}
+
+.hop-vang {
+  padding: 10px 14px;
+  background: #FFE082;
+  border-radius: 6px;
+}
+
+.hop-vang ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  padding-left: 16px;
+}
+
+.khung-nd {
+  margin-top: 16px;
+  padding: 24px 14px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+}
+
+.giua {
+  margin-top: 14px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Vùng 4: Quảng cáo */
+.quang-cao {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 10px;
+}
+
+.quang-cao img {
+  width: 100%;
+}
+
+/* Màn hình nhỏ: gộp về 1 cột */
+@media (max-width: 700px) {
+  .khung-4-vung {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+}
