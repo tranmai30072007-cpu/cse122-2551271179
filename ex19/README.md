@@ -34,7 +34,7 @@ Xây dựng trang web trình bày bài viết giới thiệu Mũi Né và cảnh
 Trang web hiển thị bài viết Mũi Né với hình ảnh ở một bên và nội dung ở bên còn lại. Tiêu đề, các địa danh được nhấn mạnh và khung nội dung được định dạng theo thiết kế CSS.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế tại mục này sau khi hoàn thành.
+![Giao diện Bài viết “Mũi Né – Huyền bí và quyến rũ”](images/demo.png)
 
 ## 8. Tác giả và liên hệ
 

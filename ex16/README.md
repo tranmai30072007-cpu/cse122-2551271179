@@ -37,8 +37,7 @@ Xây dựng ứng dụng quản lý danh sách công việc bằng HTML, CSS và
 Ứng dụng hiển thị danh sách công việc rõ ràng, cho phép thêm, đánh dấu hoàn thành và xóa công việc. Số lượng việc chưa hoàn thành được cập nhật sau mỗi thao tác.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế tại mục này sau khi hoàn thành.
-
+![Giao diện To-do list](images/demo.png)
 ## 8. Tác giả và liên hệ
 
 - Họ và tên: Trần Thị Mai

@@ -38,8 +38,7 @@ Xây dựng trang web thử nghiệm các hiệu ứng hình ảnh bằng CSS v�
 Trang web hiển thị ảnh hoa hồng và các nút hiệu ứng. Khi chọn từng nút, ảnh thay đổi theo hiệu ứng tương ứng và nút đang chọn được đánh dấu.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế tại mục này sau khi hoàn thành.
-
+![Giao diện Phòng thí nghiệm hiệu ứng ảnh](images/demo.png)
 ## 8. Tác giả và liên hệ
 
 - Họ và tên: Trần Thị Mai

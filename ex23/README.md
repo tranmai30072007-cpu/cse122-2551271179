@@ -41,8 +41,7 @@ Xây dựng trang thư viện ảnh giới thiệu 6 địa danh nổi bật c�
 Trang web hiển thị thư viện gồm 6 ảnh theo bố cục 3 cột. Khi rê chuột lên từng ảnh, ảnh phóng to mượt mà trong khung và chú thích địa danh vẫn hiển thị rõ ràng.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế tại mục này sau khi hoàn thành.
-
+![Giao diện Thư viện ảnh – Hiệu ứng Hover](images/demo.png)
 ## 8. Tác giả và liên hệ
 
 - Họ và tên: Trần Thị Mai

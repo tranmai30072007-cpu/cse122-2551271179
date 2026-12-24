@@ -35,7 +35,7 @@ Xây dựng trang web dạng bài viết giới thiệu bông điên điển, m�
 Trang web hiển thị bài viết giới thiệu bông điên điển với bố cục văn bản và hình ảnh, chữ cái đầu đoạn được nhấn mạnh, cùng danh sách các món ăn đặc trưng miền Nam.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế tại mục này sau khi hoàn thành.
+![Giao diện Bài viết giới thiệu Bông điên điển](images/demo.png)
 
 ## 8. Tác giả và liên hệ
 
