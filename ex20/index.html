@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Bộ lọc SVG tạo gợn sóng -->
+  <svg width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.01 0.08" numOctaves="2" result="nhieu" />
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="15" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+
+  <div class="khung-anh">
+    <img src="images/hoahong.gif" alt="Hoa hồng" id="anh" class="gray">
+    <p class="chu-kim">Special For You</p>
+  </div>
+
+  <div class="thanh-nut" id="thanh-nut">
+    <button data-hieu-ung="gray" class="chon">Gray</button>
+    <button data-hieu-ung="xray">Xray</button>
+    <button data-hieu-ung="invert">Invert</button>
+    <button data-hieu-ung="fliph">FlipH</button>
+    <button data-hieu-ung="flipv">FlipV</button>
+    <button data-hieu-ung="glow">Glow</button>
+    <button data-hieu-ung="shadow">Shadow</button>
+    <button data-hieu-ung="bold-shadow">Bold Shadow</button>
+    <button data-hieu-ung="drop-shadow">DropShadow</button>
+    <button data-hieu-ung="blur">Blur</button>
+    <button data-hieu-ung="wave">Wave</button>
+    <button data-hieu-ung="mask">Mask</button>
+    <button data-hieu-ung="alpha">Alpha</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

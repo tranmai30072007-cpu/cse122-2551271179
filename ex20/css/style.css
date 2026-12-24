@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 24px 16px;
+  background: #080c10;
+  font-family: Arial, sans-serif;
+}
+
+.khung-anh {
+  max-width: 440px;
+  margin: 0 auto 24px;
+  padding: 20px;
+  background: #1c2226;
+  border-radius: 12px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.khung-anh img {
+  max-width: 100%;
+  transition: filter 0.4s, transform 0.4s;
+}
+
+.chu-kim {
+  margin-top: 12px;
+  font-size: 26px;
+  font-style: italic;
+  background: linear-gradient(90deg, #d4a017, #fff3a0, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.thanh-nut button {
+  padding: 8px 16px;
+  border: 1px solid #3a4248;
+  border-radius: 6px;
+  background: #1c2226;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.thanh-nut button.chon {
+  background: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* 13 hiệu ứng */
+#anh.gray        { filter: grayscale(1); }
+#anh.xray        { filter: invert(1) grayscale(1); }
+#anh.invert      { filter: invert(1); }
+#anh.fliph       { transform: scaleX(-1); }
+#anh.flipv       { transform: scaleY(-1); }
+#anh.glow        { filter: drop-shadow(0 0 14px #ffd700); }
+#anh.shadow      { filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.8)); }
+#anh.bold-shadow { filter: drop-shadow(8px 8px 0 #000000); }
+#anh.drop-shadow { filter: drop-shadow(18px 18px 6px rgba(255, 255, 255, 0.35)); }
+#anh.blur        { filter: blur(3px); }
+#anh.wave        { filter: url(#song); transform: skewX(6deg); }
+#anh.mask        { filter: contrast(1.8) brightness(0.85); }
+#anh.alpha       { filter: opacity(0.4); }
