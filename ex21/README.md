@@ -37,8 +37,7 @@ Xây dựng giao diện trang chủ cho hệ thống bài tập Lập trình Web
 Trang web hiển thị đầy đủ banner, menu dọc, nội dung chính và quảng cáo. Trên màn hình nhỏ, các khu vực tự chuyển thành bố cục một cột.
 
 ## 7. Ảnh chụp giao diện
-Có thể bổ sung ảnh chụp giao diện thực tế tại mục này sau khi hoàn thành.
-
+![Giao diện  Hệ thống bài tập Lập trình Web](images/demo.png)
 ## 8. Tác giả và liên hệ
 
 - Họ và tên: Trần Thị Mai
