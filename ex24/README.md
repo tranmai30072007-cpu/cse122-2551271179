@@ -47,7 +47,7 @@ Không cần cài đặt thư viện hoặc máy chủ riêng để chạy trang
 
 ## 7. Ảnh chụp giao diện
 
-Có thể bổ sung ảnh chụp giao diện thực tế của bài làm tại mục này sau khi hoàn thành.
+![Giao diện Bảng giá khóa học](images/demo.png)
 
 ## 8. Tác giả và liên hệ
 
