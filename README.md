@@ -37,6 +37,25 @@ Các bài tập được tổ chức theo từng thư mục riêng biệt:
 | `ex09/` | Bài thực hành số 09 |
 | `ex10/` | Bài thực hành số 10 |
 | `ex11/` | Bài thực hành số 11 |
+| `ex12/` | Bài thực hành số 12 |
+| `ex13/` | Bài thực hành số 13 |
+| `ex14/` | Bài thực hành số 14 |
+| `ex15/` | Bài thực hành số 15 |
+| `ex16/` | Bài thực hành số 16 |
+| `ex17/` | Bài thực hành số 17 |
+| `ex18/` | Bài thực hành số 18 |
+| `ex19/` | Bài thực hành số 19 |
+| `ex20/` | Bài thực hành số 20 |
+| `ex21/` | Bài thực hành số 21 |
+| `ex22/` | Bài thực hành số 22 |
+| `ex23/` | Bài thực hành số 23 |
+| `ex24/` | Bài thực hành số 24 |
+| `ex25/` | Bài thực hành số 25 |
+| `ex26/` | Bài thực hành số 26 |
+| `ex27/` | Bài thực hành số 27 |
+| `ex28/` | Bài thực hành số 28 |
+| `ex29/` | Bài thực hành số 29 |
+| `ex30/` | Bài thực hành số 30 |
 
 Mỗi thư mục chứa các tệp mã nguồn và tài nguyên liên quan đến bài thực hành tương ứng.
 
