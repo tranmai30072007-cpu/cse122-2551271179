@@ -4,7 +4,7 @@
 Xây dựng trang hiển thị bảng kết quả học tập bằng HTML, CSS và Bootstrap 6. Bảng trình bày thông tin sinh viên, điểm trung bình và trạng thái học tập, kết hợp thanh phân trang.
 
 ## 2. Ảnh giới thiệu
-![Giao diện bảng kết quả học tập](images/giao-dien-ex29.png)
+![Giao diện bảng kết quả học tập](images/demo.png)
 
 *Hình 1. Giao diện bảng kết quả học tập.*
 
