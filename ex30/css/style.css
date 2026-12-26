@@ -1,0 +1,31 @@
+:root {
+  --rong-sidebar: 230px;
+}
+
+.sidebar {
+  width: var(--rong-sidebar);
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
+
+/* Dưới 768px: sidebar nằm trên, nội dung nằm dưới */
+@media (max-width: 767px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .row.min-vh-100 {
+    align-content: flex-start;
+  }
+
+  main.col {
+    flex-basis: 100%;
+  }
+
+  .thanh-dau {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+}
