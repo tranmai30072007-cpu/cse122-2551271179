@@ -4,7 +4,7 @@
 Xây dựng trang web giới thiệu các điểm đến du lịch Việt Nam bằng HTML, CSS và Bootstrap 6. Trang sử dụng Carousel để trình chiếu hình ảnh, kết hợp Tabs để phân chia thông tin giới thiệu, lịch trình và chi phí.
 
 ## 2. Ảnh giới thiệu
-![Giao diện Khám phá điểm đến](images/giao-dien-ex28.png)
+![Giao diện Khám phá điểm đến](images/demo.png)
 
 *Hình 1. Giao diện trình chiếu các điểm đến du lịch.*
 
