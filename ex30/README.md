@@ -4,7 +4,7 @@
 Xây dựng giao diện bảng điều khiển quản trị học phần Web bằng HTML, CSS và Bootstrap 6. Trang cung cấp khu vực điều hướng, các thẻ thống kê và danh sách tiến độ học tập theo chương.
 
 ## 2. Ảnh giới thiệu
-![Giao diện bảng điều khiển CSE.TLU Admin](images/giao-dien-ex30.png)
+![Giao diện bảng điều khiển CSE.TLU Admin](images/demo.png)
 
 *Hình 1. Giao diện bảng điều khiển quản trị.*
 
