@@ -1,0 +1,19 @@
+:root {
+  --cao-anh: 175px;
+}
+
+.card-img-top {
+  height: var(--cao-anh);
+  object-fit: cover;
+}
+
+#mdBody {
+  white-space: pre-line; /* giữ xuống dòng trong data-info */
+}
+
+/* Màn hình điện thoại */
+@media (max-width: 575px) {
+  h2 {
+    font-size: 1.5rem;
+  }
+}
