@@ -1,0 +1,17 @@
+:root {
+  --rong-bang: 560px;
+}
+
+/* Giữ cột không bị bóp, màn hình hẹp thì cuộn ngang */
+.table {
+  min-width: var(--rong-bang);
+  white-space: nowrap;
+}
+
+/* Màn hình điện thoại */
+@media (max-width: 575px) {
+  .thanh-dau {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
