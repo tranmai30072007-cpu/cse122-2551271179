@@ -1,0 +1,33 @@
+:root {
+  --rong-khung: 900px;
+  --cao-anh: 360px;
+}
+
+.khung {
+  max-width: var(--rong-khung);
+}
+
+.carousel-item img {
+  height: var(--cao-anh);
+  object-fit: cover;
+}
+
+/* Màn hình điện thoại: ảnh thấp hơn, chú thích rộng và chữ nhỏ hơn */
+@media (max-width: 575px) {
+  :root {
+    --cao-anh: 240px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .chu-thich {
+    width: 90%;
+    font-size: 0.8rem;
+  }
+
+  .chu-thich h5 {
+    font-size: 1rem;
+  }
+}
