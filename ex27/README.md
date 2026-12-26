@@ -4,7 +4,7 @@
 Xây dựng trang giới thiệu các danh lam thắng cảnh Việt Nam bằng HTML, CSS và Bootstrap 6. Trang trình bày các địa điểm bằng thẻ Card, kết hợp hộp thoại chi tiết và phần thông tin dạng Accordion.
 
 ## 2. Ảnh giới thiệu
-![Giao diện danh lam thắng cảnh](images/giao-dien-ex27.png)
+![Giao diện danh lam thắng cảnh](images/demo.png)
 
 *Hình 1. Giao diện giới thiệu các danh lam thắng cảnh.*
 
