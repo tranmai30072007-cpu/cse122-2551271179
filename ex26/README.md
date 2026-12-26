@@ -4,7 +4,7 @@
 Xây dựng biểu mẫu đăng ký tham gia Câu lạc bộ Lập trình Web bằng HTML, CSS và Bootstrap 6. Trang cho phép sinh viên nhập thông tin cá nhân, chọn kỹ năng yêu thích và gửi đăng ký.
 
 ## 2. Ảnh giới thiệu
-![Giao diện đăng ký Câu lạc bộ Lập trình Web](images/giao-dien-ex26.png)
+![Giao diện đăng ký Câu lạc bộ Lập trình Web](images/demo.png)
 
 *Hình 1. Giao diện biểu mẫu đăng ký câu lạc bộ.*
 
