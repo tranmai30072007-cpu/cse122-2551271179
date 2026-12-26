@@ -1,0 +1,24 @@
+:root {
+  --rong-the: 720px;
+}
+
+.club-card {
+  max-width: var(--rong-the);
+}
+
+#ketQua {
+  overflow-wrap: anywhere;
+}
+
+/* Màn hình điện thoại: hai nút trải hết chiều ngang */
+@media (max-width: 480px) {
+  .nhom-nut {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .nhom-nut button {
+    margin: 0;
+  }
+}
